@@ -54,14 +54,7 @@ The application can receive submitted username, email and feedback information a
 
 The application does not yet include MySQL integration, persistent data storage, user authentication or password hashing.
 
-## Future Improvements
 
-- Connect Flask with MySQL.
-- Store user registration details.
-- Implement secure password hashing and authentication.
-- Store and retrieve feedback.
-- Implement CRUD operations.
-- Improve validation and application security.
 
 ## Learning Journey
 
